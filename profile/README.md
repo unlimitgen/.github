@@ -10,7 +10,7 @@
 - Тарифы и лимиты: [https://unlimitgen.com/pricing](https://unlimitgen.com/pricing)
 - Документация API и MCP: [https://unlimitgen.com/docs](https://unlimitgen.com/docs)
 - Подключение AI-клиентов по MCP: [https://unlimitgen.com/connect](https://unlimitgen.com/connect)
-- Журнал (гайды по изображениям, видео, озвучке и SMM): [https://unlimitgen.com/blog](https://unlimitgen.com/blog)
+- Документация по задачам: [изображения](https://unlimitgen.com/docs/api/images), [видео](https://unlimitgen.com/docs/api/video), [озвучка](https://unlimitgen.com/docs/api/speech), [чат](https://unlimitgen.com/docs/api/chat)
 - Индекс для LLM: [https://unlimitgen.com/llms.txt](https://unlimitgen.com/llms.txt) и [https://unlimitgen.com/llms-full.txt](https://unlimitgen.com/llms-full.txt)
 - Спецификация OpenAPI 3.1: [https://unlimitgen.com/openapi.json](https://unlimitgen.com/openapi.json)
 - Веб-студия и API-ключи: [https://studio.unlimitgen.com](https://studio.unlimitgen.com)
