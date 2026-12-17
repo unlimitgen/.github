@@ -4,17 +4,19 @@
 
 > **English summary:** UnlimitGen is a fixed-price ruble subscription with hourly quotas for images (including Nano Banana 3), speech synthesis, audio transcription, short video, and text models — accessible via web studio (`studio.unlimitgen.com`), public HTTP API (`https://api.unlimitgen.com/v1`), and Streamable HTTP MCP (`https://api.unlimitgen.com/mcp`).
 
+[Открыть сайт и посмотреть условия](https://unlimitgen.com/?utm_source=github&utm_medium=readme&utm_campaign=org-profile&utm_content=quickstart)
+
 ## Быстрые ссылки
 
-- Сайт: [https://unlimitgen.com](https://unlimitgen.com)
-- Тарифы и лимиты: [https://unlimitgen.com/pricing](https://unlimitgen.com/pricing)
-- Документация API и MCP: [https://unlimitgen.com/docs](https://unlimitgen.com/docs)
-- Подключение AI-клиентов по MCP: [https://unlimitgen.com/connect](https://unlimitgen.com/connect)
-- Журнал (гайды по изображениям, видео, озвучке и SMM): [https://unlimitgen.com/blog](https://unlimitgen.com/blog)
-- Индекс для LLM: [https://unlimitgen.com/llms.txt](https://unlimitgen.com/llms.txt) и [https://unlimitgen.com/llms-full.txt](https://unlimitgen.com/llms-full.txt)
-- Спецификация OpenAPI 3.1: [https://unlimitgen.com/openapi.json](https://unlimitgen.com/openapi.json)
+- Сайт: [https://unlimitgen.com](https://unlimitgen.com?utm_source=github&utm_medium=readme&utm_campaign=org-profile&utm_content=guide)
+- Тарифы и лимиты: [https://unlimitgen.com/pricing](https://unlimitgen.com/pricing?utm_source=github&utm_medium=readme&utm_campaign=org-profile&utm_content=guide)
+- Документация API и MCP: [https://unlimitgen.com/docs](https://unlimitgen.com/docs?utm_source=github&utm_medium=readme&utm_campaign=org-profile&utm_content=guide)
+- Подключение AI-клиентов по MCP: [https://unlimitgen.com/connect](https://unlimitgen.com/connect?utm_source=github&utm_medium=readme&utm_campaign=org-profile&utm_content=guide)
+- Журнал (гайды по изображениям, видео, озвучке и SMM): [https://unlimitgen.com/blog](https://unlimitgen.com/blog?utm_source=github&utm_medium=readme&utm_campaign=org-profile&utm_content=guide)
+- Индекс для LLM: [https://unlimitgen.com/llms.txt](https://unlimitgen.com/llms.txt?utm_source=github&utm_medium=readme&utm_campaign=org-profile&utm_content=guide) и [https://unlimitgen.com/llms-full.txt](https://unlimitgen.com/llms-full.txt?utm_source=github&utm_medium=readme&utm_campaign=org-profile&utm_content=guide)
+- Спецификация OpenAPI 3.1: [https://unlimitgen.com/openapi.json](https://unlimitgen.com/openapi.json?utm_source=github&utm_medium=readme&utm_campaign=org-profile&utm_content=guide)
 - Веб-студия и API-ключи: [https://studio.unlimitgen.com](https://studio.unlimitgen.com)
-- Поддержка в Telegram: [@Unlimitgen_bot](https://t.me/Unlimitgen_bot) ([страница поддержки](https://unlimitgen.com/support))
+- Поддержка в Telegram: [@Unlimitgen_bot](https://t.me/Unlimitgen_bot) ([страница поддержки](https://unlimitgen.com/support?utm_source=github&utm_medium=readme&utm_campaign=org-profile&utm_content=guide))
 
 ## Тарифы и модель часовых квот
 
@@ -31,7 +33,7 @@
 | Видео | 60 кредитов на 30 дней | 150 кредитов на 30 дней | 600 кредитов на 30 дней |
 | Задач одновременно | 5 | 15 | 25 |
 
-Почасовые лимиты обновляются каждый час; видеокредиты учитываются за 30-дневный период подписки. Подробнее — на странице [тарифов](https://unlimitgen.com/pricing).
+Почасовые лимиты обновляются каждый час; видеокредиты учитываются за 30-дневный период подписки. Подробнее — на странице [тарифов](https://unlimitgen.com/pricing?utm_source=github&utm_medium=readme&utm_campaign=org-profile&utm_content=guide).
 
 ## Каталог моделей
 
@@ -59,11 +61,11 @@
 
 ## Публичный HTTP API и MCP
 
-- **HTTP API Base URL:** `https://api.unlimitgen.com/v1` ([документация](https://unlimitgen.com/docs/api), [OpenAI SDK](https://unlimitgen.com/docs/compatibility), [OpenAPI 3.1](https://unlimitgen.com/openapi.json))
+- **HTTP API Base URL:** `https://api.unlimitgen.com/v1` ([документация](https://unlimitgen.com/docs/api?utm_source=github&utm_medium=readme&utm_campaign=org-profile&utm_content=guide), [OpenAI SDK](https://unlimitgen.com/docs/compatibility?utm_source=github&utm_medium=readme&utm_campaign=org-profile&utm_content=guide), [OpenAPI 3.1](https://unlimitgen.com/openapi.json?utm_source=github&utm_medium=readme&utm_campaign=org-profile&utm_content=guide))
 - **Авторизация:** `Authorization: Bearer <ключ>` — ключи с префиксом `ug_` создаются в кабинете `https://studio.unlimitgen.com/client/keys` и показываются один раз.
 - **Идемпотентность:** на каждый новый POST-запрос генерации передавайте уникальный `Idempotency-Key` (UUID или строка 8–128 символов). После разрыва сети статус и результат восстанавливаются через `GET /v1/requests/{id}`.
 - **Эндпоинты:** `GET /v1/models`, `GET /v1/usage`, `POST /v1/chat/completions`, `POST /v1/images/generations`, `POST /v1/audio/speech`, `POST /v1/audio/transcriptions`, `POST /v1/videos/generations`, `GET /v1/videos/generations/{id}`, `GET /v1/requests/{id}`, `GET /v1/files/{id}`.
-- **Удалённый MCP-сервер:** `https://api.unlimitgen.com/mcp` (транспорт Streamable HTTP, `Authorization: Bearer <ключ>`, инструменты: `models`, `usage`, `create_request`, `request_status`). Пошаговая настройка для Claude Code, Codex, Cursor, VS Code, Gemini CLI и n8n — на [unlimitgen.com/connect](https://unlimitgen.com/connect) и в [документации MCP](https://unlimitgen.com/docs/mcp).
+- **Удалённый MCP-сервер:** `https://api.unlimitgen.com/mcp` (транспорт Streamable HTTP, `Authorization: Bearer <ключ>`, инструменты: `models`, `usage`, `create_request`, `request_status`). Пошаговая настройка для Claude Code, Codex, Cursor, VS Code, Gemini CLI и n8n — на [unlimitgen.com/connect](https://unlimitgen.com/connect?utm_source=github&utm_medium=readme&utm_campaign=org-profile&utm_content=guide) и в [документации MCP](https://unlimitgen.com/docs/mcp?utm_source=github&utm_medium=readme&utm_campaign=org-profile&utm_content=guide).
 
 ## Стартовые репозитории
 
